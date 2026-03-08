@@ -1,2 +1,2 @@
-# GitHub Project Demo
-- This is a project demonstrating how to create a github repository
+## GitHub Project Demo
+- This is an introductory project demonstrating how to manage a GitHub repository
